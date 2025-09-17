@@ -1,0 +1,34 @@
+{
+  "todos": [
+    {
+      "id": "2",
+      "title": "Giặt quần áo",
+      "completed": true
+    },
+    {
+      "id": "d516",
+      "title": "Thì phải",
+      "completed": false
+    },
+    {
+      "id": "f397",
+      "title": "Phải gìii",
+      "completed": false
+    },
+    {
+      "id": "0bf5",
+      "title": "Phảiii",
+      "completed": false
+    },
+    {
+      "id": "c45e",
+      "title": "Phải CHỊUUUUUU",
+      "completed": false
+    },
+    {
+      "id": "4fa6",
+      "title": "ĐỪNG CÓ KÊU",
+      "completed": false
+    }
+  ]
+}
